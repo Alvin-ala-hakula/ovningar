@@ -83,12 +83,62 @@
 //     Console.WriteLine("Det är inte en siffra!");
 // }
 // Console.ReadLine();
-  
+
 
 
 //8
+// int c = 5;
 
 
+// while(c != 0) 
+// {
+
+//     Console.WriteLine("skriv ett numer ");
+//     string a = Console.ReadLine();
+
+//     int b = 1;
+
+//     int.TryParse(a, out b);
+
+
+//     if (b > 5)
+//     {
+//         Console.WriteLine("Högre än 5!");
+//     }
+
+
+
+//     c--;
+
+// }
+// Console.ReadLine();
 //9
+// using System.ComponentModel;
+
+// Console.WriteLine("hur mycket pengar har du?");
+// bool w = false;
+// while (w != true)
+// {
+//     string d = Console.ReadLine();
+//     int a = 0;
+//     w = int.TryParse(d, out a);
+//     if (w != true)
+//     {
+//         Console.WriteLine("det måste vara ett numer");
+
+
+
+//     }
+//     else
+//     {
+
+//         Console.WriteLine("bra!");
+
+//     }
+
+
+// }
+
+// Console.ReadLine();
 
 //10
