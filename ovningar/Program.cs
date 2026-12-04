@@ -142,3 +142,32 @@
 // Console.ReadLine();
 
 //10
+// int correctNum = 40;
+// bool a = false;
+// int guess = 0;
+// while (guess != correctNum)
+// {
+
+//     Console.WriteLine("gissa rätt sifra");
+//     string b = Console.ReadLine();
+//     a = int.TryParse(b, out guess);
+
+//     if (guess < correctNum)
+//     {
+//         Console.WriteLine("siffran är för låg");
+//     }
+
+//     else if (guess > correctNum)
+//     {
+//         Console.WriteLine("siffran är för hög");
+//     }
+
+//     else if (guess == correctNum)
+//     {
+//         Console.WriteLine("rätt nummer");
+//     }
+
+
+// }
+
+// Console.ReadLine();
